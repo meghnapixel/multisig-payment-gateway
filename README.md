@@ -314,6 +314,6 @@ This is a learning project and **has not been audited**. Known limitations:
 
 ## 13. Team and license
 
-Built by Avantika Chakraborty and team for CS2614 Fundamentals of Blockchain, RV University, Bengaluru.
+Built by Meghna Nair, Avantika Chakraborty and Deepti N Katti for CS2614 Fundamentals of Blockchain, RV University, Bengaluru.
 
 Released under the MIT license.
